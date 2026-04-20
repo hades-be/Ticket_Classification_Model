@@ -1,0 +1,69 @@
+{
+  "Access": {
+    "precision": 0.8787718369507675,
+    "recall": 0.8773784355179705,
+    "f1-score": 0.8780745834435335,
+    "support": 1892.0
+  },
+  "Administrative rights": {
+    "precision": 0.7246376811594203,
+    "recall": 0.7352941176470589,
+    "f1-score": 0.7299270072992701,
+    "support": 476.0
+  },
+  "HR Support": {
+    "precision": 0.8545983278807706,
+    "recall": 0.8217406501223349,
+    "f1-score": 0.837847469707769,
+    "support": 2861.0
+  },
+  "Hardware": {
+    "precision": 0.8398293029871977,
+    "recall": 0.82,
+    "f1-score": 0.8297962052002811,
+    "support": 3600.0
+  },
+  "Internal Project": {
+    "precision": 0.8048387096774193,
+    "recall": 0.8800705467372134,
+    "f1-score": 0.8407750631844987,
+    "support": 567.0
+  },
+  "Miscellaneous": {
+    "precision": 0.7962682803832577,
+    "recall": 0.8493813878429263,
+    "f1-score": 0.8219677251431546,
+    "support": 1859.0
+  },
+  "Purchase": {
+    "precision": 0.9290123456790124,
+    "recall": 0.91350531107739,
+    "f1-score": 0.9211935730680949,
+    "support": 659.0
+  },
+  "Storage": {
+    "precision": 0.8838120104438643,
+    "recall": 0.9161028416779432,
+    "f1-score": 0.8996677740863788,
+    "support": 739.0
+  },
+  "Support": {
+    "precision": 1.0,
+    "recall": 0.8461538461538461,
+    "f1-score": 0.9166666666666666,
+    "support": 13.0
+  },
+  "accuracy": 0.8432812253276488,
+  "macro avg": {
+    "precision": 0.8568631661290789,
+    "recall": 0.8510696818640758,
+    "f1-score": 0.8528795630888497,
+    "support": 12666.0
+  },
+  "weighted avg": {
+    "precision": 0.8440642390418119,
+    "recall": 0.8432812253276488,
+    "f1-score": 0.843336925243934,
+    "support": 12666.0
+  }
+}

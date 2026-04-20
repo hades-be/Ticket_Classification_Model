@@ -1,0 +1,24 @@
+# Core data science
+numpy
+pandas
+scipy
+matplotlib
+seaborn
+
+# Machine learning
+scikit-learn
+
+# NLP / text preprocessing
+nltk
+
+# Deep learning
+torch
+tqdm
+
+# Jupyter
+jupyter
+notebook
+ipykernel
+
+# Excel support
+openpyxl
