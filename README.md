@@ -1,7 +1,5 @@
 # IT Ticket Classification
 
-A machine learning project that automatically classifies IT support tickets into categories based on their text content.
-
 ## Overview
 
 Given the text of an IT support ticket, the model predicts which category it belongs to. This helps route tickets to the right team automatically.
